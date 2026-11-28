@@ -1,5 +1,14 @@
 # IMDB TT Grabber
 
+[![Latest release](https://img.shields.io/github/v/release/g-nit/imdb-tt-grabber?label=release&color=f0a500)](https://github.com/g-nit/imdb-tt-grabber/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/g-nit/imdb-tt-grabber/total?label=downloads&color=blue)](https://github.com/g-nit/imdb-tt-grabber/releases)
+![Manifest V3](https://img.shields.io/badge/Manifest-V3-4285F4?logo=googlechrome&logoColor=white)
+![Chrome](https://img.shields.io/badge/Chrome-supported-4285F4?logo=googlechrome&logoColor=white)
+![Firefox](https://img.shields.io/badge/Firefox-supported-FF7139?logo=firefoxbrowser&logoColor=white)
+[![OMDb API](https://img.shields.io/badge/OMDb-API-F5C518)](https://www.omdbapi.com/)
+[![GitHub stars](https://img.shields.io/github/stars/g-nit/imdb-tt-grabber?style=flat&color=yellow)](https://github.com/g-nit/imdb-tt-grabber/stargazers)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-gnit-FFDD00?logo=buymeacoffee&logoColor=black)](https://www.buymeacoffee.com/gnit)
+
 **IMDB TT Grabber** is a simple Chrome extension that extracts the IMDB title from any IMDB URL and makes it easy to copy. Perfect for quickly grabbing movie or TV show titles for spreadsheets, notes, or social sharing.
 
 ---
